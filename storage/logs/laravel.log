@@ -1,0 +1,27 @@
+[2026-12-04 06:54:47] local.ERROR: Command "migratephp" is not defined.
+
+Did you mean one of these?
+    migrate
+    migrate:fresh
+    migrate:install
+    migrate:refresh
+    migrate:reset
+    migrate:rollback
+    migrate:status {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"migratephp\" is not defined.
+
+Did you mean one of these?
+    migrate
+    migrate:fresh
+    migrate:install
+    migrate:refresh
+    migrate:reset
+    migrate:rollback
+    migrate:status at C:/laragon/www/projek-resa-laravel13/data-guru/vendor/symfony/console/Application.php:831)
+[stacktrace]
+#0 C:/laragon/www/projek-resa-laravel13/data-guru/vendor/symfony/console/Application.php(332): Symfony/Component/Console/Application->find()
+#1 C:/laragon/www/projek-resa-laravel13/data-guru/vendor/symfony/console/Application.php(228): Symfony/Component/Console/Application->doRun()
+#2 C:/laragon/www/projek-resa-laravel13/data-guru/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run()
+#3 C:/laragon/www/projek-resa-laravel13/data-guru/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle()
+#4 C:/laragon/www/projek-resa-laravel13/data-guru/artisan(16): Illuminate/Foundation/Application->handleCommand()
+#5 {main}
+"} 
